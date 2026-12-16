@@ -1,0 +1,10 @@
+{
+  "description": "Race karts around a track in an exciting, easy-to-play game for players seeking a quick burst of arcade-style fun.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
