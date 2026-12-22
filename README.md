@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-48%25-yellow)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Night Circuit Karting 是一款完全离线的浏览器 3D 卡丁车竞速游戏：SVG 俯视赛道 + 手写 3D 软件光栅化追尾视角（`Circuit3D.tsx`），键盘操控、3 圈计时赛、WebAudio 合成引擎声。基于 React 19 + Vite 8 + Tailwind CSS 4，零游戏引擎、零额外运行时依赖。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
