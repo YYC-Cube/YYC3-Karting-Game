@@ -24,6 +24,21 @@
 
 Night Circuit Karting 是一款完全离线的浏览器 3D 卡丁车竞速游戏：SVG 俯视赛道 + 手写 3D 软件光栅化追尾视角（`Circuit3D.tsx`），键盘操控、3 圈计时赛、WebAudio 合成引擎声。基于 React 19 + Vite 8 + Tailwind CSS 4，零游戏引擎、零额外运行时依赖。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
+## 🌍 设计语言 · Design Language
+
+**双语全局全维度覆盖 / Bilingual global coverage in all dimensions**
+
+- 当前语种 / Current language：**中文 / Chinese**（默认显示 / default display）
+- 副语种 / Secondary language：English
+- 可安装 YYC³ 自研语言包 / Installable YYC³ self-developed i18n package：
+
+```bash
+npm i @yyc3/i18n-core
+```
+
+> `@yyc3/i18n-core` 是 YYC³（YanYuCloudCube）智能应用链中的国际化基础设施层，为整个生态提供多语言、AI 翻译、MCP 协议集成能力——YYC³ 生态「五高五标五化五维」核心理念在国际化领域的具体落地。
+> `@yyc3/i18n-core` is the i18n infrastructure layer of the YYC³ (YanYuCloudCube) intelligent application chain, providing multilingual support, AI translation and MCP protocol integration — a concrete implementation of the YYC³ "Five-High, Five-Standard, Five-Transformation, Five-Dimension" philosophy.
+
 ## 特性
 
 - **双视角渲染**（`src/App.tsx` / `src/Circuit3D.tsx`）：SVG 图案化俯视赛道（草地/沥青/看台纹理）与 Canvas 2D 软件光栅化的 3D 追尾摄像机视角，无 WebGL、无 three.js。
