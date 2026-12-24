@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-karting-game", "ai-family", "coverage-gated", "game", "karting", "racing", "typescript", "web-game", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
