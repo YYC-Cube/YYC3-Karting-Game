@@ -433,7 +433,8 @@ if (import.meta.hot && typeof servedAt === 'number') {
       const init = typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function'
         ? { cache: 'no-store', signal: AbortSignal.timeout(fetchTimeoutMs) }
         : { cache: 'no-store' }
-      fetch(location.href, init)
+      // 同源探活：仅请求开发服务器根路径，不请求用户提供的动态 URL
+      fetch('/', init)
         .then((res) => {
           if (settled) return
           if (res.ok) {
