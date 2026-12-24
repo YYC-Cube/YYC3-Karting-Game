@@ -1,10 +1,15 @@
 {
-  "description": "Race karts around a track in an exciting, easy-to-play game for players seeking a quick burst of arcade-style fun.",
+  "description": "轻量易上手的赛道卡丁车竞速游戏，带来快速街机竞速体验。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 卡丁车竞速",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }

@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@yyc3/i18n-core':
+        specifier: 3.6.1
+        version: 3.6.1
       react:
         specifier: ^19.0.0
         version: 19.2.4
@@ -486,6 +489,15 @@ packages:
 
   '@vitest/spy@5.0.3':
     resolution: {integrity: sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg==}
+
+  '@yyc3/i18n-core@3.6.1':
+    resolution: {integrity: sha512-rywlXBlqmzrmNO7uVe8YFEIRIxjeFLi+wuvgI3RfbO/yqhYZ129VfSDo+Hchz5F5AZAY7qIMDJnKEwaZz6xvrw==}
+    engines: {node: '>=20.19.0'}
+    peerDependencies:
+      lit: ^3.0.0
+    peerDependenciesMeta:
+      lit:
+        optional: true
 
   assertion-error@2.0.1:
     resolution: {integrity: sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCYc6AknXGYoB6grJqyeby7jv12JUQgmTAnIDnbck1uxksT4dzN3PWBA==}
@@ -1216,6 +1228,8 @@ snapshots:
       vite: 8.1.7(@types/node@22.19.17)(jiti@2.6.1)
 
   '@vitest/spy@5.0.3': {}
+
+  '@yyc3/i18n-core@3.6.1': {}
 
   assertion-error@2.0.1: {}
 
