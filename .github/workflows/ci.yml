@@ -43,7 +43,17 @@ jobs:
         run: pnpm run build
 
       - name: Upload build artifact
+        if: github.server_url == 'https://github.com'
         uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          retention-days: 7
+          if-no-files-found: error
+      # 产物按平台分流：官方 @v4 把非 github.com 的服务端判为 GHES 并直接报错，而 @v3 在 GitHub 已停用（Gitea 原生实现的是 v3 产物接口）
+      - name: Upload build artifact (Gitea)
+        if: github.server_url != 'https://github.com'
+        uses: actions/upload-artifact@v3
         with:
           name: dist
           path: dist
