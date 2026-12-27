@@ -26,22 +26,22 @@
   },
   "dependencies": {
     "@yyc3/i18n-core": "3.6.1",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.0.0",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^22.0.0",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
-    "@vitejs/plugin-react": "^6.0.0",
-    "@vitest/coverage-v8": "5.0.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/coverage-v8": "5.1.2",
     "jsdom": "31.3.0",
-    "oxfmt": "^0.76.0",
-    "tailwindcss": "^4.0.0",
+    "oxfmt": "^0.84.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^5.7.0",
-    "vite": "^8.1.7",
-    "vitest": "5.0.3"
+    "vite": "^8.4.6",
+    "vitest": "5.1.2"
   },
   "packageManager": "pnpm@10.27.0"
 }
